@@ -1,0 +1,57 @@
+{
+  "spdxVersion": "SPDX-2.3",
+  "dataLicense": "CC0-1.0",
+  "SPDXID": "SPDXRef-DOCUMENT",
+  "name": "sample-syft-sbom",
+  "documentDescribes": ["SPDXRef-Root"],
+  "packages": [
+    {
+      "SPDXID": "SPDXRef-Root",
+      "name": "example-app",
+      "versionInfo": "1.0.0",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/example-app@1.0.0"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Pkg-A",
+      "name": "direct-lib",
+      "versionInfo": "2.1.0",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/direct-lib@2.1.0"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Pkg-B",
+      "name": "shared-transitive",
+      "versionInfo": "0.9.1",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/shared-transitive@0.9.1"
+        }
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "spdxElementId": "SPDXRef-Root",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Pkg-A"
+    },
+    {
+      "spdxElementId": "SPDXRef-Pkg-A",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Pkg-B"
+    }
+  ]
+}

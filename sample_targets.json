@@ -1,0 +1,12 @@
+[
+  { "ecosystem": "npm", "name": "express" },
+  { "ecosystem": "npm", "name": "next" },
+  { "ecosystem": "npm", "name": "axios" },
+  { "ecosystem": "npm", "name": "eslint", "version": "9.17.0" },
+  { "ecosystem": "npm", "name": "vite", "version": "6.0.5" },
+  { "ecosystem": "pypi", "name": "fastapi", "version": "0.115.6" },
+  { "ecosystem": "pypi", "name": "flask", "version": "3.1.0" },
+  { "ecosystem": "pypi", "name": "requests" },
+  { "ecosystem": "pypi", "name": "pydantic" },
+  { "ecosystem": "pypi", "name": "pytest" }
+]
